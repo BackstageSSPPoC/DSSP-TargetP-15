@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: DSSP-TargetP-15
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/DSSP-TargetP-15
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/DSSP-TargetP-15/main
+    argocd/app-name: dssp-targetp-15-dev
+    backstage.io/kubernetes-id: DSSP-TargetP-15
+    sonarqube.org/project-key: dssp-targetp-15
+spec:
+  type: service
+  lifecycle: dev
+  owner: user:default/guest
